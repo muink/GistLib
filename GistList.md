@@ -3,6 +3,7 @@
 ### My
 
   - [新版亚马逊APP切换国家教程][7e2f4d804877014109bb102ea2e6bca8]
+  - [Minecraft 资源分类][d47b2f4c7a60bb30886f3a571568a383]
   - [Youtube 节点地区分配][268f740a6bc8e779c6e90416afd2450c]
   - [Network address processing code snippet][a846a0890803b355c2f75342a653a9b3]
   - [Get DNS PTR][460cb60c8417a4963be92771b1f561aa]
@@ -199,6 +200,7 @@
 [ba0415f18e33e5e5e42eb03c64ca47c5]: https://gist.github.com/muink/ba0415f18e33e5e5e42eb03c64ca47c5
 [9359e5a944bc5ba16f1da6f94d42621d]: https://gist.github.com/muink/9359e5a944bc5ba16f1da6f94d42621d
 [7e2f4d804877014109bb102ea2e6bca8]: https://gist.github.com/muink/7e2f4d804877014109bb102ea2e6bca8
+[d47b2f4c7a60bb30886f3a571568a383]: https://gist.github.com/muink/d47b2f4c7a60bb30886f3a571568a383
 [268f740a6bc8e779c6e90416afd2450c]: https://gist.github.com/muink/268f740a6bc8e779c6e90416afd2450c
 [a901839ab52d41da3fc588f523fc6d75]: https://gist.github.com/muink/a901839ab52d41da3fc588f523fc6d75
 [5fab45f29e0670b83b4efa2a48e9d7d7]: https://gist.github.com/muink/5fab45f29e0670b83b4efa2a48e9d7d7
