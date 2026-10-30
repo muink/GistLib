@@ -92,6 +92,8 @@
 
 ### Forked
 
+  - [Openwrt high-availability](https://openwrt.org/docs/guide-user/network/high-availability)
+  - [RouterOS+OpenWRT通过VRRP实现网关冗余分流](https://www.enchipmicro.com/2025/12/22/routerosopenwrt%E9%80%9A%E8%BF%87vrrp%E5%AE%9E%E7%8E%B0%E7%BD%91%E5%85%B3%E5%86%97%E4%BD%99%E5%88%86%E6%B5%81/)
   - [製作 macOS Sequoia 15 系統安裝映像檔（ISO、DMG）教學](https://web.archive.org/web/20250614020413/https://www.tokfun.net/os/mac/make-macos-sequoia-installer-iso-dmg/)
   - [夸克网盘不限速教程](https://github.com/muink/GistLib/blob/master/QuarkCloud-unlimited-speed/2025.7最新夸克网盘不限速教程.html)
   - [Github仓库由于DMCA被封怎么办?](https://web.archive.org/web/20251015144642/https://chegva.com/5145.html)
